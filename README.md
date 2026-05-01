@@ -91,10 +91,11 @@ O ChurchGest **é e sempre será gratuito**. Este princípio está registrado:
 
 **Idealizador e Desenvolvedor:** Kerson Kleber Espínola Pereira
 **Cidade:** Itabuna, Bahia — Brasil
-**Vínculo institucional:** UFSB — Universidade Federal do Sul da Bahia (SAI)
+**Atuação:** Professor e especialista em Libras — desenvolvedor independente
 **Parceria técnica:** IA Claude / Anthropic
 
 > *A concepção, arquitetura, design, escolha de funcionalidades e toda a direção criativa são de autoria exclusiva de Kerson Kleber Espínola Pereira.*
+> *Este sistema foi criado de forma autônoma, fora de qualquer âmbito institucional, sem titularidade de terceiros.*
 > *O uso de IA como ferramenta de produtividade não constitui coautoria.*
 
 ---
